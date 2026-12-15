@@ -47,8 +47,8 @@ permissions:
 
 jobs:
   factory:
-    uses: jatwell93/software-factory/.github/workflows/factory.yml@affc933e5127a0a549c037818161e20647146dbf
+    uses: jatwell93/software-factory/.github/workflows/factory.yml@200303e04a1741589718f7d3b8fde5cd6a17a9b1
     with:
-      factory_ref: affc933e5127a0a549c037818161e20647146dbf
+      factory_ref: 200303e04a1741589718f7d3b8fde5cd6a17a9b1
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
