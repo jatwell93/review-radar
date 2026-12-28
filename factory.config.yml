@@ -24,7 +24,8 @@ protected_paths:
   - backend/requirements-dev.txt
 review_bots:
   - cursor
-  - sentry
+  - github-actions
 # Sentry comments only on findings; its Seer check ends on every PR, so count that as its review.
 review_bot_checks:
   sentry: Seer Code Review
+  github-actions: ocr / OCR review
