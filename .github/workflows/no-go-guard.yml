@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   guard:
-    uses: jatwell93/software-factory/.github/workflows/no-go-guard.yml@200303e04a1741589718f7d3b8fde5cd6a17a9b1
+    uses: jatwell93/software-factory/.github/workflows/no-go-guard.yml@87c6a18e61d82904ce300d1ec60093ad0f901088
     with:
-      factory_ref: 200303e04a1741589718f7d3b8fde5cd6a17a9b1
+      factory_ref: 87c6a18e61d82904ce300d1ec60093ad0f901088
       pr: ${{ inputs.pr }}
